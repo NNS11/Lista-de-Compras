@@ -1,0 +1,47 @@
+body {
+font-family: Arial, sans-serif;
+background: wheat;
+text-align: center;
+padding: 20px;
+}
+
+
+h1 {
+color: brown;
+}
+
+
+input {
+padding: 8px;
+width: 200px;
+}
+
+
+button {
+padding: 8px 12px;
+margin: 5px;
+cursor: pointer;
+}
+
+
+ul {
+list-style: none;
+padding: 0;
+}
+
+
+li {
+background: bisque;
+margin: 5px auto;
+padding: 10px;
+width: 250px;
+display: flex;
+justify-content: space-between;
+border: 1px solid brown;
+}
+
+
+.bought {
+text-decoration: line-through;
+color: brown;
+}
